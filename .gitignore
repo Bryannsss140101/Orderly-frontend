@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.*
+
+# Production builds and bundler caches
+dist/
+dist-ssr/
+.vite/
+coverage/
+
+# Local environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and package-manager debug files
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Temporary browser profiles and test output
+.tmp-*/
+playwright-report/
+test-results/
+
+# TypeScript build metadata
+*.tsbuildinfo
+
+# Editor and operating-system files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
